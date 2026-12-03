@@ -29,6 +29,9 @@
 .history-actions button{padding:7px 8px}
 /* Preview text needs a readable size and clear contrast, especially on long PDFs. */
 .preview-modal{width:min(1000px,100%);max-height:min(92vh,1000px)}
+/* Bootstrap's .modal-backdrop.show fades the whole wrapper, including its content. */
+#previewModal.modal-backdrop.show{opacity:1;background:rgb(33 27 29 / 52%)}
+#previewModal .preview-modal{opacity:1;background:#fffdf9}
 .preview-body{padding:22px clamp(16px,4vw,38px);background:#fffdf9}
 .preview-page{max-width:850px;margin:0 auto;padding:16px 0;border-bottom-color:#e8dfd5}
 .preview-page small{font-size:11px;color:#766758}
